@@ -1,9 +1,10 @@
 # Langes Messer — October 17, 2026
 
-Photo uploads for the Atilivs Ironworks portfolio entry at `/works/langes-messer/`.
+Photographs used in the published Atilivs Ironworks portfolio entry at `/works/langes-messer/`.
 
-Upload photographs into this folder directly from the phone, keeping their exact filenames. Five photographs shared in chat:
-- `IMG_1313.jpeg` — hilt, long nagel, copper inlay and pattern-welded blade
+Upload photographs into this folder directly from the phone, keeping their exact filenames. Six photographs uploaded to GitHub (the earlier shared IMG_1313.jpeg is not in this folder):
+- `IMG_1706.jpeg` — additional project image
+- `IMG_1707.jpeg` — additional project image
 - `IMG_1710.jpeg` — peened tang, pommel and purpleheart scales
 - `IMG_1709.jpeg` — guard/nagel, blade pattern and copper inlay
 - `IMG_1708.jpeg` — guard, nagel and inlay close-up
