@@ -554,3 +554,21 @@ img { height:auto; }
   .nav nav a{font-size:10px;letter-spacing:0}
   .brand{font-size:19px}
 }
+
+
+/* Full Atilivs Ironworks seal below the footer introduction. */
+footer .contact-grid > div:first-child::after {
+  content: "";
+  display: block;
+  width: 132px;
+  height: 132px;
+  margin-top: 18px;
+  background: url("/assets/atilivs-full-seal.webp") center / contain no-repeat;
+}
+@media (max-width: 600px) {
+  footer .contact-grid > div:first-child::after {
+    width: 110px;
+    height: 110px;
+    margin-top: 12px;
+  }
+}
