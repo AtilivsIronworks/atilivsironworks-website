@@ -572,3 +572,35 @@ footer .contact-grid > div:first-child::after {
     margin-top: 12px;
   }
 }
+
+/* Leave room for the sticky header when scrolling to a link or its target. */
+html:has(.skip-link) {
+  scroll-padding-top: 100px;
+}
+body:has(.skip-link) main :is(h2, h3, h4)[id] {
+  scroll-margin-top: 0;
+}
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: var(--linen);
+  color: var(--charcoal);
+}
+.skip-link:not(:focus) { clip-path: inset(50%); }
+body:has(.skip-link) a:focus-visible {
+  outline: 2px solid var(--bronze);
+  outline-offset: 4px;
+}
+
+@media (max-width: 1050px) {
+  html:has(.skip-link) { scroll-padding-top: 150px; }
+}
+@media (max-width: 600px) {
+  html:has(.skip-link) { scroll-padding-top: 172px; }
+}
+@media (max-width: 350px) {
+  body:has(.skip-link) .nav nav a { font-size: 11px; }
+}
