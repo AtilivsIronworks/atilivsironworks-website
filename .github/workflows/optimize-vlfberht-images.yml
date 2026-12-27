@@ -49,8 +49,8 @@ jobs:
               if web in srcs:
                   assert (base / web).is_file(), f"Optimized image missing: {web}"
                   assert (base / web).stat().st_size < (base / name).stat().st_size * .85
-          assert len(srcs) == 7
-          assert figure_count == 7
+          assert len(srcs) == 8
+          assert figure_count == 8
           print("Images, citations and figure count verified.")
           PY
       - name: Commit optimized images
