@@ -42,6 +42,8 @@ The Pohansko sword illustration by N. Koštová (Košta et al., 2019, fig. 21, p
 
 ## Maintenance checklist
 
+Run `python3 scripts/check_site_links.py` to check internal HTML links, anchors, image references and other local assets before publishing. GitHub runs the same check on pull requests and pushes to `main`. External links and Cloudflare routing are verified separately.
+
 1. Review the relevant current files and documentation before editing.
 2. Change only what is needed; avoid rebuilding existing features.
 3. Confirm internal links, image files, captions, attribution, and canonical paths.
